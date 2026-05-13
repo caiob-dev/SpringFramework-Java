@@ -1,4 +1,4 @@
-package br.com.aluraspring.ScreenMatch.Model;
+package br.com.aluraspring.ScreenMatch.Models;
 
 import com.fasterxml.jackson.annotation.JsonAlias;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
